@@ -63,10 +63,14 @@ console.log("===========================");
 
 ```
 
+왜 때문에 
+     Square.prototype = new Rectangle();
+-->  Square.prototype.constructor = Rectangle;
+구문이 필요한지 모르겠다..
+
 
 https://jsdev.kr/t/topic/4004/2 
 
-
 정답의 가까운 말
 
-난아직 멀었다..
+난 아직 멀었다
