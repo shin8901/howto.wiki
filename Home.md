@@ -1,3 +1,4 @@
+```
 function Rectangle(length, width) {
     this.length = length;
     this.width = width;
@@ -60,7 +61,7 @@ console.log("===========================");
 //console.log(square instanceof Rectangle); // true
 //console.log(square instanceof Object); // true
 
-
+```
 
 
 https://jsdev.kr/t/topic/4004/2 
